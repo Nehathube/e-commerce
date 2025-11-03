@@ -1,0 +1,24 @@
+/* src/index.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global Styles */
+body {
+  @apply bg-light text-dark font-sans;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  @apply font-bold text-dark;
+}
+
+a {
+  @apply transition-colors;
+}
+
+button {
+  @apply font-medium transition-all;
+}
